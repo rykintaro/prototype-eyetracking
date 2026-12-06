@@ -1,13 +1,3 @@
-# Prototyp: Cross-Plattform Eye-Tracking-Software
-
-Prototyp zur Bachelorarbeit „Cross-Plattform Eye-Tracking-Software für Tobii-Eyetracker“ (FH Vorarlberg).
-
-**Autor:** Ali Kilci · **Betreuer:** Walter Ritter · **Stand:** Dezember 2026
-
-## Ziel des Prototyps
-
-Der Prototyp zeigt das Grundgerüst der modularen Architektur, noch ohne Eyetracker. Statt eines Geräts liefert die Maus simulierte Blickdaten. Die Oberfläche zeigt den Blickpunkt live als Punkt an und gibt die Daten zusätzlich im Terminal aus.
-
 ## Aufbau
 
 ```
@@ -26,7 +16,6 @@ Die Oberfläche kennt nur `GazeSample` und `GazeSource`. Welche Datenquelle verw
 
 ## Starten
 
-Voraussetzung: Python 3.10 (passend zum Tobii Pro SDK)
 
 ```
 py -3.10 -m venv .venv
@@ -35,14 +24,11 @@ pip install PySide6
 python main.py
 ```
 
-Unter macOS und Linux wird die Umgebung mit `source .venv/bin/activate` aktiviert.
-
-## Stand und nächste Schritte
+## Stand
 
 - [x] Datenformat und Schnittstelle
 - [x] Simulierte Datenquelle (Maus)
 - [x] Live-Anzeige des Blickpunkts
-- [ ] Aufzeichnung als CSV
-- [ ] Tobii-Adapter für das Altgerät (SDK 1.x)
-- [ ] Kalibrierung
-- [ ] Fixationserkennung (I-VT), Heatmap und Gaze Plot
+- [ ] 
+- [ ] 
+...
